@@ -1,0 +1,3 @@
+D:/hand-gestures-mouse/build/CMakeFiles/VirtualMouse.dir
+D:/hand-gestures-mouse/build/CMakeFiles/ALL_BUILD.dir
+D:/hand-gestures-mouse/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,10 @@
+^D:\HAND-GESTURES-MOUSE\CMAKELISTS.TXT
+setlocal
+D:\CMake\bin\cmake.exe -SD:/hand-gestures-mouse -BD:/hand-gestures-mouse/build --check-stamp-file D:/hand-gestures-mouse/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
